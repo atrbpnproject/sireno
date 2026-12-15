@@ -2,12 +2,13 @@
  * - Halaman & file aplikasi: ambil dari jaringan dulu (selalu versi terbaru), pakai cache bila offline.
  * - Pustaka dari CDN (versi terkunci, mis. xlsx-js-style@1.2.0): pakai cache dulu.
  * Naikkan CACHE_VERSION bila daftar PRECACHE berubah. */
-const CACHE_VERSION = 'sireno-v1';
+const CACHE_VERSION = 'sireno-v2';
 const PRECACHE = [
   './',
   './index.html',
   './manifest.webmanifest',
   './pwa.js',
+  './cari-data.js',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/icon-maskable-512.png',
